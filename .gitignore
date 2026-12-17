@@ -1,0 +1,13 @@
+# Không bao giờ đưa bí mật / dữ liệu thật lên GitHub
+fb_sheet_sa.json
+service_account.json
+credentials.json
+sheet_reports_registry.json
+checklist_config.json
+drive_reports_config.json
+*.env
+.env
+.env.*
+__pycache__/
+*.pyc
+*.xlsx
